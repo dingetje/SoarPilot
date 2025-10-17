@@ -7,7 +7,7 @@ It enhances a pilot's level of information, helping him/her to make informed spe
 In addition, using an attached GPS and the logger function, the pilot can download and plot the flight track information after flying for futher analysis or just for fun!
 
 
-It will run on the popular PalmOS compatible devices with PalmOS 3.0 or higher as well as most Windows WinMobile/PocketPC devices using [StyleTap®](https://soaringpilot.meansolutions.nl/doku.php/soarpilot:styletap_differences) support. 
+It will run on the popular PalmOS compatible devices with PalmOS 3.0 or higher as well as most Windows WinMobile/PocketPC devices using [StyleTap®](http://soaringpilot.meansolutions.nl/doku.php/soarpilot:styletap_differences) support. 
 Best of all, it's available free of charge. It uses McCready theory to calculate the speed-to-fly/final glide and the altitude required to fly a certain 
 distance assuming a given head/tailwind and airmass movement. If a GPS is not available, the distance to fly can be entered manually. 
 However if one is available, SoarPilot can process GPS data using the Palm PDA's serial interface. The GPS must be capable of outputting data which is compatible with 
@@ -22,7 +22,7 @@ is used to enhance the accuracy of many of the calculated values.
 ## Manual
 The official DokuWiki community driven user manual is lost over the years, but a backup copy is hosted here:
 
-[SoarPilot User Manual](https://soaringpilot.meansolutions.nl/doku.php/soarpilot:sp_intro).
+[SoarPilot User Manual](http://soaringpilot.meansolutions.nl/doku.php/soarpilot:sp_intro).
 
 (_excuses for the platitude of link rot in the manual_)
 
